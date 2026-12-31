@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "macserve": {
+      "type": "http",
+      "url": "https://macserve.io/mcp"
+    }
+  }
+}
