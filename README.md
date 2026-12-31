@@ -44,7 +44,7 @@ Deploying uses the terminal, so it needs Claude Code.
 - **Your project files** go to your own Mac over SSH. They pass through MacServe's servers encrypted, so MacServe can't read them.
 - **No tracking.** The plugin has no analytics and doesn't send your conversations to MacServe.
 
-On your server, Claude gives each project its own user, a folder in `/srv/apps` and a systemd service that starts it. The plugin itself contains no scripts. Claude asks before it installs software, removes a project, deletes data or copies passwords to the server.
+On your server, Claude gives each project its own user, a folder in `/srv/apps` and a systemd service that starts it. The plugin contains no scripts. Its skills list the commands Claude uses, and tell it not to run commands that MacServe or your server send back. Claude asks before it installs software, removes a project, deletes data or copies passwords to the server.
 
 See the [privacy policy](https://macserve.io/privacy).
 
