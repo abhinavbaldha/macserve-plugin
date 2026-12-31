@@ -14,7 +14,7 @@
   "supportUrl": "https://macserve.io/contact",
   "privacyPolicyUrl": "https://macserve.io/privacy",
   "termsOfServiceUrl": "https://macserve.io/terms",
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "license": "MIT",
   "keywords": [
     "hosting",
