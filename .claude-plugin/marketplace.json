@@ -1,0 +1,12 @@
+{
+  "name": "macserve",
+  "description": "The MacServe plugin for Claude.",
+  "owner": { "name": "MacServe", "email": "support@macserve.io" },
+  "plugins": [
+    {
+      "name": "macserve",
+      "source": "./",
+      "description": "Put your projects online from your own Mac."
+    }
+  ]
+}
