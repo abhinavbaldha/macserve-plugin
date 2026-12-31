@@ -7,7 +7,7 @@
   },
   "plugins": [
     {
-      "name": "macserve-hosting",
+      "name": "macserve",
       "source": "./",
       "description": "Host AI and side projects on your own Mac. Deploy, update and connect custom domains from Claude."
     }
