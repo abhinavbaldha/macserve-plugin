@@ -1,10 +1,10 @@
 {
-  "name": "macserve",
-  "displayName": "MacServe",
-  "version": "1.0.3",
+  "name": "macserve-hosting",
+  "displayName": "MacServe by Delta Four Labs",
+  "version": "1.0.4",
   "description": "Host AI and side projects on your own Mac. Deploy, update and connect custom domains from Claude.",
   "author": {
-    "name": "MacServe",
+    "name": "Delta Four Labs",
     "email": "support@macserve.io",
     "url": "https://macserve.io"
   },

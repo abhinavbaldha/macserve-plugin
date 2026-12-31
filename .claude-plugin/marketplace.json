@@ -2,12 +2,12 @@
   "name": "macserve",
   "description": "MacServe's plugin for Claude",
   "owner": {
-    "name": "MacServe",
+    "name": "Delta Four Labs",
     "email": "support@macserve.io"
   },
   "plugins": [
     {
-      "name": "macserve",
+      "name": "macserve-hosting",
       "source": "./",
       "description": "Host AI and side projects on your own Mac. Deploy, update and connect custom domains from Claude."
     }
