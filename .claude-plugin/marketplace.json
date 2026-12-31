@@ -1,12 +1,15 @@
 {
   "name": "macserve",
-  "description": "The MacServe plugin for Claude.",
-  "owner": { "name": "MacServe", "email": "support@macserve.io" },
+  "description": "MacServe's plugin for Claude",
+  "owner": {
+    "name": "MacServe",
+    "email": "support@macserve.io"
+  },
   "plugins": [
     {
       "name": "macserve",
       "source": "./",
-      "description": "Put your projects online from your own Mac."
+      "description": "Host AI and side projects on your own Mac. Deploy, update and connect custom domains from Claude."
     }
   ]
 }

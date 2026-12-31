@@ -2,8 +2,12 @@
   "name": "macserve",
   "displayName": "MacServe",
   "version": "1.0.0",
-  "description": "Put your projects online from your own Mac. Claude deploys them to a Linux server on your Mac, gives each one an HTTPS address and connects your domain.",
-  "author": { "name": "MacServe", "email": "support@macserve.io", "url": "https://macserve.io" },
+  "description": "Host AI and side projects on your own Mac. Deploy, update and connect custom domains from Claude.",
+  "author": {
+    "name": "MacServe",
+    "email": "support@macserve.io",
+    "url": "https://macserve.io"
+  },
   "homepage": "https://macserve.io",
   "repository": "https://github.com/abhinavbaldha/macserve-plugin",
   "documentationUrl": "https://macserve.io/docs/ai-assistants",
@@ -12,5 +16,13 @@
   "termsOfServiceUrl": "https://macserve.io/terms",
   "icon": "./icon.png",
   "license": "MIT",
-  "keywords": ["hosting", "deploy", "mac", "self-hosting", "domains", "https", "linux"]
+  "keywords": [
+    "hosting",
+    "deploy",
+    "mac",
+    "self-hosting",
+    "domains",
+    "https",
+    "linux"
+  ]
 }
