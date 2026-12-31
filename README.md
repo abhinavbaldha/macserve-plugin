@@ -17,7 +17,7 @@ MacServe runs a Linux server on your Mac. Every project gets a public HTTPS addr
 1. In Claude Code, run:
 
    ```
-   /plugin install macserve-hosting --marketplace abhinavbaldha/macserve-plugin
+   /plugin install macserve --marketplace abhinavbaldha/macserve-plugin
    ```
 
 2. Run `/mcp`, choose macserve and sign in. You decide which Macs Claude can access and what it can do.
@@ -34,9 +34,9 @@ MacServe runs a Linux server on your Mac. Every project gets a public HTTPS addr
 
 | Skill | What it does |
 |---|---|
-| `/macserve-hosting:deploy` | Deploys, updates, rolls back, pauses and removes projects |
-| `/macserve-hosting:setup` | Sets up MacServe on a Mac and helps when the server is offline |
-| `/macserve-hosting:connect-domain` | Connects a custom domain and checks its DNS records |
+| `/macserve:deploy` | Deploys, updates, rolls back, pauses and removes projects |
+| `/macserve:setup` | Sets up MacServe on a Mac and helps when the server is offline |
+| `/macserve:connect-domain` | Connects a custom domain and checks its DNS records |
 
 Deploying uses the terminal, so it needs Claude Code.
 
