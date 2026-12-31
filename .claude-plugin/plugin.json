@@ -1,7 +1,7 @@
 {
   "name": "macserve",
   "displayName": "MacServe",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Host AI and side projects on your own Mac. Deploy, update and connect custom domains from Claude.",
   "author": {
     "name": "MacServe",
