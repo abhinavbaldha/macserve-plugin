@@ -38,13 +38,20 @@ MacServe runs a Linux server on your Mac. Every project gets a public HTTPS addr
 
 Deploying uses the terminal, so it needs Claude Code.
 
+## What it sets up
+
+- **On the computer where you use Claude:** an SSH key, `~/.ssh/macserve_ed25519`, and your server's identity, `~/.ssh/macserve_known_hosts`.
+- **On your server:** for each project a user, a folder in `/srv/apps` and a systemd service that starts it. The server's SSH becomes reachable over the internet, so Claude can upload your projects.
+
+Claude asks before a project's first deploy, and before it installs software, removes a project, deletes data or copies passwords to the server. To undo it, ask Claude to remove a project or its SSH key.
+
+The plugin connects only to macserve.io: to the MacServe tools, and to your own server at an address that ends in `.connect.macserve.io`. It contains no scripts. Its skills list the commands Claude uses, and tell it not to run commands that MacServe or your server send back.
+
 ## Privacy
 
 - **MacServe gets** your project names, ports and domains, and a public SSH key. Claude creates the key on your computer in `~/.ssh/macserve_ed25519`. The private key never leaves it.
 - **Your project files** go to your own Mac over SSH. They pass through MacServe's servers encrypted, so MacServe can't read them.
 - **No tracking.** The plugin has no analytics and doesn't send your conversations to MacServe.
-
-On your server, Claude gives each project its own user, a folder in `/srv/apps` and a systemd service that starts it. The plugin contains no scripts. Its skills list the commands Claude uses, and tell it not to run commands that MacServe or your server send back. Claude asks before it installs software, removes a project, deletes data or copies passwords to the server.
 
 See the [privacy policy](https://macserve.io/privacy).
 
