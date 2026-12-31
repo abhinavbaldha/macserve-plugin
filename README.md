@@ -2,6 +2,8 @@
 
 Host your AI and side projects on your own Mac, and deploy them from Claude.
 
+This is the official MacServe plugin. It's made by Delta Four Labs, the company that runs [macserve.io](https://macserve.io/about).
+
 MacServe runs a Linux server on your Mac. Every project gets a public HTTPS address, and you can connect your own domain. With this plugin, Claude sets up the server, deploys your projects and keeps them up to date.
 
 ## Requirements
@@ -15,7 +17,7 @@ MacServe runs a Linux server on your Mac. Every project gets a public HTTPS addr
 1. In Claude Code, run:
 
    ```
-   /plugin install macserve --marketplace abhinavbaldha/macserve-plugin
+   /plugin install macserve-hosting --marketplace abhinavbaldha/macserve-plugin
    ```
 
 2. Run `/mcp`, choose macserve and sign in. You decide which Macs Claude can access and what it can do.
@@ -32,9 +34,9 @@ MacServe runs a Linux server on your Mac. Every project gets a public HTTPS addr
 
 | Skill | What it does |
 |---|---|
-| `/macserve:deploy` | Deploys, updates, rolls back, pauses and removes projects |
-| `/macserve:setup` | Sets up MacServe on a Mac and helps when the server is offline |
-| `/macserve:connect-domain` | Connects a custom domain and checks its DNS records |
+| `/macserve-hosting:deploy` | Deploys, updates, rolls back, pauses and removes projects |
+| `/macserve-hosting:setup` | Sets up MacServe on a Mac and helps when the server is offline |
+| `/macserve-hosting:connect-domain` | Connects a custom domain and checks its DNS records |
 
 Deploying uses the terminal, so it needs Claude Code.
 
